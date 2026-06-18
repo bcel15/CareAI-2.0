@@ -1,0 +1,44 @@
+# =========================
+# 🔹 CareAI Configuration
+# =========================
+
+# Ollama API
+ollama_url: "http://localhost:11434/api/generate"
+model_name: "mistral"
+
+# Files
+memory_file: "careai_memory.json"
+
+# Ollama generation options
+generation:
+  num_predict: 120
+  temperature: 0.7
+  top_p: 0.9
+
+# Risk score thresholds
+risk_thresholds:
+  critical: 20
+  declining: 10
+  decay_minutes: 5
+
+severity_matrix:
+  neutral: 0
+  happiness: 0
+  gratitude: 0
+  boredom: 1
+  fatigue: 1
+  sleep_issue: 1
+  appetite_loss: 2
+  sadness: 2
+  grief: 2
+  loneliness: 2
+  social_isolation: 2
+  frustration: 3
+  anxiety: 3
+  memory_loss: 3
+  helplessness: 4
+  fear: 4
+  confusion: 4
+  disorientation: 5
+  medication_issue: 5
+  health_concern: 5
